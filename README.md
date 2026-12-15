@@ -3,6 +3,7 @@
 Working preservation and playability restoration for **Oni** (2001, Windows, Bungie West), tested on the ROG Ally X.
 
 - Portfolio guide: https://www.anthonylzq.dev/preservation/oni/
+- Archive.org item: https://archive.org/details/oni-pc-preservation-pack
 
 ## Contents
 
